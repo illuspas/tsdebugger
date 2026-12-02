@@ -2,13 +2,6 @@
 用于调试RTMP、RTSP、KMP、HTTP(S)-FLV、Websocket(s)-FLV流时间戳的小工具  
 让AI Agent去调用工具测试，可以方便的调试视频流的各种时间戳，关键帧，SPS，PPS问题
 
-## Download
-- https://cdn.nodemedia.cn/tsdebugger/0.3.0/tsdebugger_windows_amd64.zip
-- https://cdn.nodemedia.cn/tsdebugger/0.3.0/tsdebugger_linux_amd64.tar.gz
-- https://cdn.nodemedia.cn/tsdebugger/0.3.0/tsdebugger_linux_arm64.tar.gz
-- https://cdn.nodemedia.cn/tsdebugger/0.3.0/tsdebugger_darwin_amd64.tar.gz
-- https://cdn.nodemedia.cn/tsdebugger/0.3.0/tsdebugger_darwin_arm64.tar.gz
-
 ## changelog
 v3.0.0
 - 增加rtsp协议
